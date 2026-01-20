@@ -1,0 +1,35 @@
+
+IActionResult Controller action-larının nece cavab qaytaracağını bildiren interfacedir.
+ Yeni: server istifadeciye ne gönderir?
+
+ViewResult
+View qaytarır (HTML sehife)
+public IActionResult Index()
+{
+    return View();
+}
+
+JsonResult
+JSON formatında data qaytarır
+public IActionResult GetUser()
+{
+    return Json(new { name = "Ayan", age = 16 });
+}
+
+RedirectResult
+Basqa URL-e yönlendirir
+return Redirect("/home/index");
+
+ContentResult
+Sade metn qaytarır
+return Content("Hello world!");
+
+FileResult
+Fayl qaytarır (download / view)
+return File(bytes, "application/pdf", "file.pdf");
+
+
+OkResult / OkObjectResult
+200 OK status code
+return Ok();
+
