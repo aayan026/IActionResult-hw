@@ -1,6 +1,6 @@
 
 IActionResult Controller action-larının nece cavab qaytaracağını bildiren interfacedir.
- Yeni: server istifadeciye ne gönderir?
+Yeni server istifadeciye ne gönderir?
 
 ViewResult
 View qaytarır (HTML sehife)
@@ -32,4 +32,5 @@ return File(bytes, "application/pdf", "file.pdf");
 OkResult / OkObjectResult
 200 OK status code
 return Ok();
+
 
